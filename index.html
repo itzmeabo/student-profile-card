@@ -14,15 +14,12 @@
 </body>
 </html>
 
-<!--
-   Reflection Questions:
+<!-- 
+  Reflection Questions:
 
-1. Element Creation: How does document.createElement() dynamically modify the DOM tree?
+  1. Element Creation: How does document.createElement() dynamically modify the DOM tree?
+  - document.createElement() instantiates a new empty HTML element node in the browser's memory. While it does not immediately insert the element into the visible page, it allocates space in memory so that text content, CSS classes, attributes, and styles can be attached offscreen before mounting it onto the active DOM tree.
 
-Ans:
-
-2. Parent-Child Relationship: Why must elements be appended to the container to appear on the page?
-
-Ans:
-
+  2. Parent-Child Relationship: Why must elements be appended to the container to appear on the page?
+  - Elements created using document.createElement() remain in a "floating" or offscreen in-memory state. The browser's layout engine only renders elements that are connected to the live DOM tree. Appending the created node as a child of an existing parent element (like #profile-container) attaches it to the DOM hierarchy, triggering the browser to render and display it on the screen.
 -->
